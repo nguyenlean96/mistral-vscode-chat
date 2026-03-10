@@ -29,7 +29,8 @@
     "languageModelChatProviders": [
       {
         "vendor": "mistral",
-        "displayName": "Mistral"
+        "displayName": "Mistral",
+        "managementCommand": "mistral.manage"
       }
     ],
     "commands": [
